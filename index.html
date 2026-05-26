@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hush</title>
+    <meta name="description" content="Hush helps you block distracting apps and take intentional breaks.">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #15151a;
+            background: #f7f8fb;
+        }
+
+        main {
+            width: min(920px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 64px 0;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(220px, 0.9fr);
+            gap: 48px;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 36px;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .brand img {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 0;
+            max-width: 620px;
+            font-size: clamp(3rem, 9vw, 6rem);
+            line-height: 0.96;
+            letter-spacing: 0;
+        }
+
+        p {
+            max-width: 560px;
+            margin: 24px 0 0;
+            color: #555866;
+            font-size: 1.15rem;
+            line-height: 1.6;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 34px;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 0 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 650;
+        }
+
+        .primary {
+            color: #fff;
+            background: #15151a;
+        }
+
+        .secondary {
+            color: #15151a;
+            background: #e7e9f0;
+        }
+
+        .image {
+            width: 100%;
+            max-width: 360px;
+            justify-self: center;
+            border-radius: 28px;
+            box-shadow: 0 28px 80px rgba(23, 30, 46, 0.18);
+        }
+
+        footer {
+            margin-top: 72px;
+            color: #747887;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 720px) {
+            main {
+                padding: 36px 0;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 34px;
+            }
+
+            .image {
+                max-width: 280px;
+                justify-self: start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="hero" aria-label="Hush app introduction">
+            <div>
+                <div class="brand">
+                    <img src="hush-icon.png" alt="Hush app icon">
+                    <span>Hush</span>
+                </div>
+                <h1>Block the noise. Get stuff done.</h1>
+                <p>Hush helps you block distracting apps, schedule focused sessions, and take intentional breaks without sending your Screen Time selections to our servers.</p>
+                <div class="actions">
+                    <a class="button primary" href="privacy-policy.html">Privacy Policy</a>
+                    <a class="button secondary" href="mailto:hush.app01@gmail.com">Contact</a>
+                </div>
+            </div>
+            <img class="image" src="hush-icon.png" alt="Hush app icon">
+        </section>
+        <footer>
+            <span>Copyright 2026 Hush.</span>
+        </footer>
+    </main>
+</body>
+</html>
